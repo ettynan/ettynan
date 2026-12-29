@@ -3,5 +3,5 @@
 I'm Erin -> Problem Solver, Operations Enthusiast, Explorer. 
 
 <!-- DAILY_FACT_START -->
-> 🧠 **Daily Fact (December 28, 2026):** Beetles taste like apples, wasps like pine nuts, and worms like fried bacon.
+> 🧠 **Daily Fact (December 29, 2026):** Bats always turn left when exiting a cave.
 <!-- DAILY_FACT_END -->
